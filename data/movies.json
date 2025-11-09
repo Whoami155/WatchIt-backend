@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "tmdb_id": 346698,
+    "title": "Barbie",
+    "year": "2023",
+    "genre": "Comedy/Fantasy",
+    "poster": "https://www.youloveit.com/uploads/posts/2023-04/1680617959_fs3-jvewcaa2jyj.jpg",
+    "backdrop": "https://i.pinimg.com/736x/e8/92/9b/e8929bfe52f769365b0b988df0944bc0.jpg",
+    "trailer": "pBk4NYhWNMM",
+    "description": "Barbie and Ken explore the real world after leaving Barbie Land, discovering the challenges and joys of human life.",
+    "castDetail": [
+      { "name": "Margot Robbie", "photo": "assets/posters/marg.jpg" },
+      { "name": "Ryan Gosling", "photo": "assets/posters/ryan.jpg" }
+    ],
+    "runtime": "1h 54m",
+    "released": "2023"
+  },
+  {
+    "id": 2,
+    "tmdb_id": 157336,
+    "title": "Interstellar",
+    "year": "2014",
+    "genre": "Sci-Fi/Drama",
+    "poster": "https://image.tmdb.org/t/p/original/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "backdrop": "assets/posters/interstellar.jpg",
+    "trailer": "zSWdZVtXT7E",
+    "description": "A former NASA pilot joins a mission through a wormhole to secure humanity's future, while struggling with the emotional toll of leaving his children behind.",
+    "castDetail": [
+      { "name": "Matthew McConaughey", "photo": "https://www.elpixer.com/uploads/2025/10/04/1759592670_824594_oFVgCA4_qkyuxelmzvzau5mvwpplmvktfje-1920_large.webp" },
+      { "name": "Anne Hathaway", "photo": "assets/posters/anne.jpg" },
+      { "name": "Jessica Chastain", "photo": "assets/posters/jess.jpg" }
+    ],
+    "runtime": "2h 49m",
+    "released": "2014"
+  },
+  {
+    "id": 3,
+    "tmdb_id": 1895,
+    "title": "Star Wars: Episode III – Revenge of the Sith",
+    "year": "2005",
+    "genre": "Action/Sci-Fi",
+    "poster": "https://i.redd.it/keaxfxiu5ble1.jpeg",
+    "backdrop": "https://i.redd.it/keaxfxiu5ble1.jpeg",
+    "trailer": "5UnjrG_N8hU",
+    "description": "After three years of war, Jedi Knight Anakin Skywalker succumbs to the dark side of the Force and becomes Darth Vader, ultimately helping the Sith overthrow the Republic.",
+    "castDetail": [
+      { "name": "Hayden Christensen", "photo": "https://i.pinimg.com/1200x/43/e8/4e/43e84ec23ceaf357e95a86b63664e555.jpg" },
+      { "name": "Ewan McGregor", "photo": "https://i.pinimg.com/1200x/38/ff/88/38ff88c449c2c19ed8ee96747b7349d1.jpg" },
+      { "name": "Natalie Portman", "photo": "https://phantom.estaticos-marca.com/f26c748219c5541d7e47a4c6b84c5619/resize/828/f/webp/assets/multimedia/imagenes/2025/01/22/17375497663734.jpg" }
+    ],
+    "runtime": "2h 20m",
+    "released": "2005"
+  },
+  {
+    "id": 4,
+    "tmdb_id": 550,
+    "title": "Fight Club",
+    "year": "1999",
+    "genre": "Drama",
+    "poster": "https://www.themoviedb.org/t/p/w1280/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+    "trailer": "dfeUzm6KF4g",
+    "description": "An office worker forms an underground fight club as a form of male bonding.",
+    "castDetail": [
+      { "name": "Brad Pitt", "photo": "https://menshealth.com.au/wp-content/uploads/2025/05/Everett20Collection-980x631.webp" },
+      { "name": "Edward Norton", "photo": "https://cdn.mos.cms.futurecdn.net/DGPeeygq6A8sBo6p7E8Ayb-1200-80.jpg.webp" },
+      { "name": "Helena Bonham Carter", "photo": "https://imgix.ranker.com/user_node_img/50129/1002576905/original/1002576905-photo-u-2045077948?auto=format&q=60&fit=crop&fm=pjpg&dpr=2&w=500" }
+    ],
+    "runtime": "2h 19m",
+    "released": "1999"
+  },
+  {
+    "id": 5,
+    "tmdb_id": 1592,
+    "title": "Awarapan",
+    "year": "2007",
+    "genre": "Romantic Drama",
+    "poster": "assets/posters/awarapan.jpg",
+    "trailer": "A3z567rXlH8",
+    "description": "A gangster tasked with killing his boss’s mistress becomes compelled to defy orders when her story’s resemblance to his own past awakens his conscience.",
+    "castDetail": [
+      { "name": "Emraan Hashmi", "photo": "assets/posters/emraan.jpg" },
+      { "name": "Shriya Saran", "photo": "https://mcdn.wallpapersafari.com/medium/54/75/TmdM8s.jpg" },
+      { "name": "Mrinalini Sharma", "photo": "https://imgs.search.brave.com/1Uwecr6jrUFjt66cGzu8S68Nj-FbVK531tJ9M6mM5Uc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk1ETmxObVV6/TXpFdFpXRXlZeTAw/Wm1JNExXSmpZalV0/TjJJME5EazBaV0pq/Wm1Rd1hrRXlYa0Zx/Y0djQC5qcGc" }
+    ],
+    "runtime": "2h 15m",
+    "released": "2007"
+  },
+  {
+    "id": 6,
+    "tmdb_id": 46648,
+    "title": "True Detective",
+    "year": "2014",
+    "genre": "Crime/Drama/Mystery",
+    "poster": "https://i.pinimg.com/736x/00/4d/1b/004d1bfc93ed7c2c3e94e4b0c9831162.jpg",
+    "backdrop": "https://i.pinimg.com/1200x/da/cc/4b/dacc4b220fcf8c9ec56dc2f8e83f0bd4.jpg",
+    "trailer": "fVQUcaO4AvE",
+    "description": "Two detectives delve into a chilling murder case in Louisiana, uncovering dark secrets and confronting their own inner demons.",
+    "castDetail": [
+      { "name": "Matthew McConaughey", "photo": "https://preview.redd.it/why-do-you-relate-to-rustin-cohle-v0-tzjdkft539ke1.jpg?width=640&crop=smart&auto=webp&s=2c6073c033bfcb0c85b2c2bc8c79f0f17bcead14" },
+      { "name": "Woody Harrelson", "photo": "https://cdn.mos.cms.futurecdn.net/7c8SPJEpJGpfBZarSTNzwn-970-80.jpg.webp" },
+      { "name": "Michelle Monaghan", "photo": "https://www.thedailybeast.com/resizer/v2/G7WQEIMCWBMVNAC4BZ3O5B5OJA.jpg?smart=true&auth=30cc10a2d16a3dbd2266393dbaf73b3e66f647fe0cc28b3a334d7681e6d501d4&width=1600&height=900" }
+    ],
+    "runtime": "8 Episodes",
+    "released": "2014"
+  }
+]
